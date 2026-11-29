@@ -25,4 +25,4 @@ An online retailer was told by its payment partner that 47 customer cards used o
 PCI DSS v4.0.1 | UK GDPR
 
 ## Document
-[View the full policy](Data-Retention-Disposal-Policy.pdf)
+[View the full policy](Cardholder-Data-Retention-Disposal-Policy.pdf)
